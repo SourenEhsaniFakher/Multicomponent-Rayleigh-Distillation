@@ -30,11 +30,11 @@ python Rayleigh_Project_Final.py
 
 The program creates a `Rayleigh_Results/` directory alongside the script, containing temperature–recovery curves, composition sensitivity plots, CSV tables, JSON convergence histories, and detailed mathematical explanations. For a shorter run, use `--skip-reference` (omits the independent DOP853 check).
 
-## Scientific findings and limitations
+## Key findings and model scope
 
-The recorded baseline results indicate that the early natural-gasoline receiver is not a stable homogeneous liquid at 15 °C. Its formal liquid-root path reaches the receiver bubble-temperature crossing near 11.21 cm³ (10.65% volume recovery). Its entire calculated curve is therefore conditional on the liquid-root assumption; the crossing does not validate the preceding path.
-
-The 200-step integration was cross-checked against DOP853 in the recorded baseline runs. Agreement is evidence of numerical consistency, not experimental validation. The atmospheric-pressure curves are simulated D86-style curves, not ASTM D86 measurements, and the LPG result is a pressurized analogue.
+- **Numerical verification:** the 200-step integration was cross-checked against DOP853, demonstrating numerical consistency rather than experimental validation.
+- **Phase stability:** at 15 °C, the natural-gasoline receiver is initially unstable as a homogeneous liquid. The formal liquid-root model crosses the bubble-temperature threshold at 11.21 cm³ (10.65% recovery); the entire curve remains conditional on that assumption.
+- **Engineering application:** atmospheric-pressure curves are simulated D86-style results (not ASTM D86 measurements); LPG is a pressurized analogue.
 
 ## Documentation
 
